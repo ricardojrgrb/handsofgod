@@ -22,7 +22,7 @@
 
 **Español:** Terminal divina de artículos científicos sagrados que ofrece acceso iluminado a investigaciones en portugués, inglés y español a través de una interfaz terminal bendecida.
 
-## ✨ Poderes Celestiais / Celestial Powers / Poderes Celestiales
+## Poderes Celestiais / Celestial Powers / Poderes Celestiales
 
 - 🌍 **Multilíngue Sagrado / Sacred Multilingual / Multiidioma Sagrado**
 - 🔍 **Busca Divina / Divine Search / Búsqueda Divina**
@@ -52,7 +52,7 @@
 - **Efeitos:** Terminal glow, scan lines, borders
 - **ASCII Logo:** Mãos de Deus em arte textual
 
-## 🚀 Iniciação Divina / Divine Setup / Configuración Divina
+## Iniciação Divina / Divine Setup / Configuración Divina
 
 ### Pré-requisitos / Prerequisites / Prerrequisitos
 ```bash
@@ -80,7 +80,7 @@ cd ../frontend
 npm install
 ```
 
-## 🔥 Execução Terminal / Terminal Execution / Ejecución Terminal
+## Execução Terminal / Terminal Execution / Ejecución Terminal
 
 ### Modo de Desenvolvimento Divino / Divine Development Mode / Modo de Desarrollo Divino
 
@@ -111,7 +111,7 @@ npm run build
 npm run preview
 ```
 
-## 🌈 Tema Terminal Divino / Divine Terminal Theme / Tema Terminal Divino
+## Tema Terminal Divino / Divine Terminal Theme / Tema Terminal Divino
 
 ### Paleta de Cores Sagradas / Sacred Color Palette / Paleta de Colores Sagrados
 ```css
@@ -137,7 +137,7 @@ npm run preview
 .card             /* Card com tema terminal */
 ```
 
-## 🌍 Internacionalização Sagrada / Sacred Internationalization / Internacionalización Sagrada
+## Internacionalização Sagrada / Sacred Internationalization / Internacionalización Sagrada
 
 ### Idiomas Suportados / Supported Languages / Idiomas Soportados
 - 🇧🇷 **Português (pt)** - Língua sagrada brasileira
@@ -162,7 +162,7 @@ GET    /api/authors               # Listar autores
 GET    /api/languages             # Idiomas suportados
 ```
 
-## 📝 Scripts Sagrados / Sacred Scripts / Scripts Sagrados
+## Scripts Sagrados / Sacred Scripts / Scripts Sagrados
 
 ```bash
 # Desenvolvimento / Development / Desarrollo
@@ -181,7 +181,7 @@ npm run format           # Formatação de código
 npm run type-check       # Verificação de tipos
 ```
 
-## 🤝 Contribuição Divina / Divine Contribution / Contribución Divina
+## Contribuição Divina / Divine Contribution / Contribución Divina
 
 1. Fork este repositório sagrado
 2. Crie uma branch celestial (`git checkout -b feature/divine-feature`)
@@ -191,7 +191,7 @@ npm run type-check       # Verificação de tipos
 
 ---
 
-## 🙏 Agradecimentos Divinos / Divine Acknowledgments / Agradecimientos Divinos
+## Agradecimentos Divinos / Divine Acknowledgments / Agradecimientos Divinos
 
 > "O conhecimento é a luz divina que ilumina as trevas da ignorância"
 > "Knowledge is the divine light that illuminates the darkness of ignorance"  
