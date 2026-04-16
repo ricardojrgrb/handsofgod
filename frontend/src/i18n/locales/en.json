@@ -1,0 +1,112 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "search": "Search",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "download": "Download",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "select": "Select",
+    "language": "Language",
+    "date": "Date",
+    "author": "Author",
+    "authors": "Authors",
+    "category": "Category",
+    "categories": "Categories",
+    "keywords": "Keywords",
+    "journal": "Journal",
+    "abstract": "Abstract",
+    "title": "Title",
+    "published": "Published",
+    "views": "Views",
+    "downloads": "Downloads"
+  },
+  "navigation": {
+    "home": "Divine Terminal",
+    "search": "Sacred Search",
+    "about": "About the Hands",
+    "articles": "Blessed Articles"
+  },
+  "home": {
+    "title": "Hands of God Terminal",
+    "subtitle": "Divine terminal for illuminated scientific articles in Portuguese, English, and Spanish",
+    "featured_articles": "Blessed Articles",
+    "recent_articles": "Recent Revelations",
+    "search_placeholder": "$ ./search --divine --query=\"sacred articles\"",
+    "browse_categories": "Browse Celestial Categories",
+    "stats": {
+      "total_articles": "Divine Articles",
+      "languages": "Sacred Languages",
+      "categories": "Celestial Categories"
+    }
+  },
+  "search": {
+    "title": "Divine Article Search",
+    "placeholder": "Enter your sacred search...",
+    "filters": "Celestial Filters",
+    "sort_by": "Sort by",
+    "sort_options": {
+      "relevance": "Divine Relevance",
+      "date": "Revelation Date",
+      "views": "Sacred Views",
+      "downloads": "Blessed Downloads"
+    },
+    "language_filter": "Filter by sacred language",
+    "category_filter": "Filter by celestial category",
+    "author_filter": "Filter by illuminated author",
+    "results": "Divine Results",
+    "no_results": "No articles found in the scriptures",
+    "showing_results": "Showing {{count}} blessed results",
+    "clear_filters": "Clear terrestrial filters"
+  },
+  "article": {
+    "abstract": "Divine Abstract",
+    "full_text": "Sacred Full Text",
+    "keywords": "Celestial Keywords",
+    "authors": "Illuminated Authors",
+    "published_in": "Divinely published in",
+    "published_date": "Revelation Date",
+    "doi": "DOI",
+    "view_count": "{{count}} sacred view",
+    "view_count_plural": "{{count}} sacred views",
+    "download_count": "{{count}} blessed download",
+    "download_count_plural": "{{count}} blessed downloads",
+    "download_pdf": "Download Divine PDF",
+    "view_source": "View Sacred Source",
+    "share": "Share Wisdom",
+    "related_articles": "Related Celestial Articles",
+    "citation": "How to Cite this Revelation"
+  },
+  "about": {
+    "title": "About the Divine Terminal",
+    "description": "Hands of God Terminal brings together sacred scientific articles from various celestial sources, providing divine and organized access to illuminated research in Portuguese, English, and Spanish.",
+    "mission": "Divine Mission",
+    "mission_text": "To democratize access to sacred scientific knowledge, facilitating the discovery and consultation of academic articles through divine grace.",
+    "features": "Celestial Powers",
+    "features_list": {
+      "multilingual": "Multi sacred language support",
+      "search": "Divine advanced search with celestial filters",
+      "categories": "Organization by blessed categories",
+      "responsive": "Terminal responsive design",
+      "free": "Divine free access"
+    }
+  },
+  "languages": {
+    "pt": "Portuguese",
+    "en": "English",
+    "es": "Spanish"
+  },
+  "errors": {
+    "generic": "An unexpected error occurred",
+    "network": "Connection error. Check your internet.",
+    "not_found": "Resource not found",
+    "server_error": "Internal server error"
+  }
+}

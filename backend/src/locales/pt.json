@@ -1,0 +1,26 @@
+{
+  "articles": {
+    "retrieved_successfully": "Artigos obtidos com sucesso",
+    "error_retrieving": "Erro ao obter artigos",
+    "id_required": "ID do artigo é obrigatório",
+    "not_found": "Artigo não encontrado",
+    "search_completed": "Busca realizada com sucesso",
+    "error_searching": "Erro ao realizar busca",
+    "download_initiated": "Download iniciado com sucesso",
+    "error_downloading": "Erro ao iniciar download",
+    "pdf_not_available": "PDF não disponível para este artigo"
+  },
+  "categories": {
+    "retrieved_successfully": "Categorias obtidas com sucesso",
+    "error_retrieving": "Erro ao obter categorias"
+  },
+  "authors": {
+    "retrieved_successfully": "Autores obtidos com sucesso",
+    "error_retrieving": "Erro ao obter autores"
+  },
+  "common": {
+    "internal_server_error": "Erro interno do servidor",
+    "not_found": "Recurso não encontrado",
+    "bad_request": "Requisição inválida"
+  }
+}

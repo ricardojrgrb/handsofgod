@@ -1,0 +1,112 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "search": "Buscar",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "view": "Ver",
+    "download": "Descargar",
+    "close": "Cerrar",
+    "back": "Volver",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "select": "Seleccionar",
+    "language": "Idioma",
+    "date": "Fecha",
+    "author": "Autor",
+    "authors": "Autores",
+    "category": "Categoría",
+    "categories": "Categorías",
+    "keywords": "Palabras clave",
+    "journal": "Revista",
+    "abstract": "Resumen",
+    "title": "Título",
+    "published": "Publicado",
+    "views": "Visualizaciones",
+    "downloads": "Descargas"
+  },
+  "navigation": {
+    "home": "Terminal Divina",
+    "search": "Búsqueda Sagrada",
+    "about": "Acerca de las Manos",
+    "articles": "Artículos Bendecidos"
+  },
+  "home": {
+    "title": "Hands of God Terminal",
+    "subtitle": "Terminal divina para artículos científicos iluminados en portugués, inglés y español",
+    "featured_articles": "Artículos Bendecidos",
+    "recent_articles": "Revelaciones Recientes",
+    "search_placeholder": "$ ./search --divine --query=\"artículos sagrados\"",
+    "browse_categories": "Explorar Categorías Celestiales",
+    "stats": {
+      "total_articles": "Artículos Divinos",
+      "languages": "Idiomas Sagrados",
+      "categories": "Categorías Celestiales"
+    }
+  },
+  "search": {
+    "title": "Búsqueda Divina de Artículos",
+    "placeholder": "Ingresa tu búsqueda sagrada...",
+    "filters": "Filtros Celestiales",
+    "sort_by": "Ordenar por",
+    "sort_options": {
+      "relevance": "Relevancia Divina",
+      "date": "Fecha de Revelación",
+      "views": "Visualizaciones Sagradas",
+      "downloads": "Descargas Bendecidas"
+    },
+    "language_filter": "Filtrar por idioma sagrado",
+    "category_filter": "Filtrar por categoría celestial",
+    "author_filter": "Filtrar por autor iluminado",
+    "results": "Resultados Divinos",
+    "no_results": "No se encontraron artículos en las escrituras",
+    "showing_results": "Mostrando {{count}} resultados bendecidos",
+    "clear_filters": "Limpiar filtros terrenales"
+  },
+  "article": {
+    "abstract": "Resumen Divino",
+    "full_text": "Texto Completo Sagrado",
+    "keywords": "Palabras clave Celestiales",
+    "authors": "Autores Iluminados",
+    "published_in": "Divinamente publicado en",
+    "published_date": "Fecha de Revelación",
+    "doi": "DOI",
+    "view_count": "{{count}} visualización sagrada",
+    "view_count_plural": "{{count}} visualizaciones sagradas",
+    "download_count": "{{count}} descarga bendecida",
+    "download_count_plural": "{{count}} descargas bendecidas",
+    "download_pdf": "Descargar PDF Divino",
+    "view_source": "Ver Fuente Sagrada",
+    "share": "Compartir Sabiduría",
+    "related_articles": "Artículos Relacionados Celestiales",
+    "citation": "Cómo Citar esta Revelación"
+  },
+  "about": {
+    "title": "Acerca del Terminal Divino",
+    "description": "Hands of God Terminal reúne artículos científicos sagrados de diversas fuentes celestiales, ofreciendo acceso divino y organizado a investigaciones iluminadas en portugués, inglés y español.",
+    "mission": "Misión Divina",
+    "mission_text": "Democratizar el acceso al conocimiento científico sagrado, facilitando el descubrimiento y consulta de artículos académicos a través de la gracia divina.",
+    "features": "Poderes Celestiales",
+    "features_list": {
+      "multilingual": "Soporte de múltiples idiomas sagrados",
+      "search": "Búsqueda divina avanzada con filtros celestiales",
+      "categories": "Organización por categorías bendecidas",
+      "responsive": "Diseño terminal responsivo",
+      "free": "Acceso divino gratuito"
+    }
+  },
+  "languages": {
+    "pt": "Portugués",
+    "en": "Inglés",
+    "es": "Español"
+  },
+  "errors": {
+    "generic": "Ocurrió un error inesperado",
+    "network": "Error de conexión. Verifica tu internet.",
+    "not_found": "Recurso no encontrado",
+    "server_error": "Error interno del servidor"
+  }
+}

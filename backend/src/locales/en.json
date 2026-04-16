@@ -1,0 +1,26 @@
+{
+  "articles": {
+    "retrieved_successfully": "Articles retrieved successfully",
+    "error_retrieving": "Error retrieving articles",
+    "id_required": "Article ID is required",
+    "not_found": "Article not found",
+    "search_completed": "Search completed successfully",
+    "error_searching": "Error performing search",
+    "download_initiated": "Download initiated successfully",
+    "error_downloading": "Error initiating download",
+    "pdf_not_available": "PDF not available for this article"
+  },
+  "categories": {
+    "retrieved_successfully": "Categories retrieved successfully",
+    "error_retrieving": "Error retrieving categories"
+  },
+  "authors": {
+    "retrieved_successfully": "Authors retrieved successfully",
+    "error_retrieving": "Error retrieving authors"
+  },
+  "common": {
+    "internal_server_error": "Internal server error",
+    "not_found": "Resource not found",
+    "bad_request": "Invalid request"
+  }
+}

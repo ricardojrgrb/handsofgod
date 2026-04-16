@@ -1,0 +1,112 @@
+{
+  "common": {
+    "loading": "Carregando...",
+    "error": "Erro",
+    "search": "Buscar",
+    "cancel": "Cancelar",
+    "save": "Salvar",
+    "delete": "Excluir",
+    "edit": "Editar",
+    "view": "Visualizar",
+    "download": "Baixar",
+    "close": "Fechar",
+    "back": "Voltar",
+    "next": "Próximo",
+    "previous": "Anterior",
+    "select": "Selecionar",
+    "language": "Idioma",
+    "date": "Data",
+    "author": "Autor",
+    "authors": "Autores",
+    "category": "Categoria",
+    "categories": "Categorias",
+    "keywords": "Palavras-chave",
+    "journal": "Revista",
+    "abstract": "Resumo",
+    "title": "Título",
+    "published": "Publicado",
+    "views": "Visualizações",
+    "downloads": "Downloads"
+  },
+  "navigation": {
+    "home": "Terminal Divino",
+    "search": "Busca Sagrada",
+    "about": "Sobre as Mãos",
+    "articles": "Artigos Abençoados"
+  },
+  "home": {
+    "title": "Hands of God Terminal",
+    "subtitle": "Terminal divino de artigos científicos iluminados em português, inglês e espanhol",
+    "featured_articles": "Artigos Abençoados",
+    "recent_articles": "Revelações Recentes",
+    "search_placeholder": "$ ./search --divine --query=\"artigos sagrados\"",
+    "browse_categories": "Navegar por Categorias Celestiais",
+    "stats": {
+      "total_articles": "Artigos Divinos",
+      "languages": "Línguas Sagradas",
+      "categories": "Categorias Celestiais"
+    }
+  },
+  "search": {
+    "title": "Busca Divina de Artigos",
+    "placeholder": "Digite sua busca sagrada...",
+    "filters": "Filtros Celestiais",
+    "sort_by": "Ordenar por",
+    "sort_options": {
+      "relevance": "Relevância Divina",
+      "date": "Data da Revelação",
+      "views": "Visualizações Sagradas",
+      "downloads": "Downloads Abençoados"
+    },
+    "language_filter": "Filtrar por idioma sagrado",
+    "category_filter": "Filtrar por categoria celestial",
+    "author_filter": "Filtrar por autor iluminado",
+    "results": "Resultados Divinos",
+    "no_results": "Nenhum artigo encontrado nas escrituras",
+    "showing_results": "Mostrando {{count}} resultados abençoados",
+    "clear_filters": "Limpar filtros terrestres"
+  },
+  "article": {
+    "abstract": "Resumo Divino",
+    "full_text": "Texto Completo Sagrado",
+    "keywords": "Palavras-chave Celestiais",
+    "authors": "Autores Iluminados",
+    "published_in": "Publicado divininamente em",
+    "published_date": "Data da Revelação",
+    "doi": "DOI",
+    "view_count": "{{count}} visualização sagrada",
+    "view_count_plural": "{{count}} visualizações sagradas",
+    "download_count": "{{count}} download abençoado",
+    "download_count_plural": "{{count}} downloads abençoados",
+    "download_pdf": "Baixar PDF Divino",
+    "view_source": "Ver Fonte Sagrada",
+    "share": "Compartilhar Sabedoria",
+    "related_articles": "Artigos Relacionados Celestiais",
+    "citation": "Como Citar esta Revelação"
+  },
+  "about": {
+    "title": "Sobre o Terminal Divino",
+    "description": "Hands of God Terminal reúne artigos científicos sagrados de diversas fontes celestiais, oferecendo acesso divino e organizado a pesquisas iluminadas em português, inglês e espanhol.",
+    "mission": "Missão Divina",
+    "mission_text": "Democratizar o acesso ao conhecimento científico sagrado, facilitando a descoberta e consulta de artigos acadêmicos através da graça divina.",
+    "features": "Poderes Celestiais",
+    "features_list": {
+      "multilingual": "Suporte a múltiplos idiomas sagrados",
+      "search": "Busca divina avançada com filtros celestiais",
+      "categories": "Organização por categorias abençoadas",
+      "responsive": "Design terminal responsivo",
+      "free": "Acesso divino gratuito"
+    }
+  },
+  "languages": {
+    "pt": "Português",
+    "en": "Inglês",
+    "es": "Espanhol"
+  },
+  "errors": {
+    "generic": "Ocorreu um erro inesperado",
+    "network": "Erro de conexão. Verifique sua internet.",
+    "not_found": "Recurso não encontrado",
+    "server_error": "Erro interno do servidor"
+  }
+}
